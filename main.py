@@ -18,9 +18,18 @@ def artcode_i(s):
         list: la liste des tuples (caractère, nombre d'occurences)
     """
     
-    # votre code ici
+    liste_c = []
+    liste_o = []
+    liste_c.append(s[0])
+    liste_o.append(1)
+    for i in range(1,len(s)):
+        if s[i] == s[i-1]:
+            liste_o[len(liste_o)-1] += 1
+        else:
+            liste_c.append(s[i])
+            liste_o.append(1)
 
-    return [ ]
+    return list(zip(liste_c, liste_o))
 
 
 def artcode_r(s):
@@ -33,11 +42,18 @@ def artcode_r(s):
         list: la liste des tuples (caractère, nombre d'occurences)
     """
     
-    # votre code ici
+    liste_c = []
+    liste_o = []
+    liste_c.append(s[0])
+    liste_o.append(1)
+    for i in range(1,len(s)):
+        if s[i] == s[i-1]:
+            liste_o[len(liste_o)-1] += 1
+        else:
+            liste_c.append(s[i])
+            liste_o.append(1)
 
-    # cas de base
-    # recherche nombre de caractères identiques au premier
-    # appel récursif
+    return list(zip(liste_c, liste_o))
 
     return []
     
